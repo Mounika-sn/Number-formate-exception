@@ -1,0 +1,10 @@
+try {
+
+}
+catch(x e)
+{
+
+}
+System.out.println("Hello");
+catch( y e)
+{}
